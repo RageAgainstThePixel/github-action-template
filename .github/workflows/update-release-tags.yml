@@ -1,11 +1,11 @@
-name: Update Action Release Tags
+name: Update Release Tags
 on:
   push:
     tags: ['*']
   workflow_dispatch:
 jobs:
   update-release-tags:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     permissions:
       contents: write
     steps:
