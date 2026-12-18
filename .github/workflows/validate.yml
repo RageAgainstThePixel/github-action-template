@@ -37,7 +37,7 @@ jobs:
         with:
           node-version: 24
       - name: Build
-        run: npm ci && npm run bundle
+        run: npm install && npm run bundle
       - uses: ./
   # the one required check: passes when every job passed, or was skipped for a draft or a docs-only change
   validate-result:
